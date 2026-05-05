@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camide Şenlik Var – Veli İzin Formu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Baloo+2:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --green: #2ecc71; --green-dark: #27ae60; --blue: #3498db; --bg: #f0f4f8; --white: #ffffff; --text: #2c3e50; --radius: 16px; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Nunito', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+        header { background: linear-gradient(135deg, #1a6b3c 0%, #27ae60 50%, #2ecc71 100%); color: white; padding: 20px; text-align: center; }
+        header h1 { font-family: 'Baloo 2', cursive; font-size: 1.8rem; font-weight: 800; }
+        .container { max-width: 650px; margin: 0 auto; padding: 16px; }
+        .card { background: white; border-radius: var(--radius); padding: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); margin-bottom: 16px; }
+        .card h2 { font-family: 'Baloo 2', cursive; font-size: 1.2rem; font-weight: 700; margin-bottom: 16px; }
+        input, select { width: 100%; padding: 14px; border: 2px solid #e0e6ed; border-radius: 12px; font-family: 'Nunito', sans-serif; font-size: 1rem; font-weight: 600; margin-bottom: 12px; }
+        input:focus, select:focus { outline: none; border-color: var(--green); }
+        .btn { width: 100%; padding: 14px; border: none; border-radius: 12px; font-family: 'Nunito', sans-serif; font-size: 1rem; font-weight: 800; cursor: pointer; transition: all 0.2s; }
+        .btn-green { background: var(--green); color: white; }
+        .btn-green:hover { background: var(--green-dark); }
+        .btn-blue { background: var(--blue); color: white; }
+        .btn-blue:hover { background: var(--blue-dark); }
+        .btn-outline { background: transparent; border: 2px solid #ddd; color: #7f8c8d; }
+        .signature-box { border: 2px dashed #ccc; border-radius: 12px; width: 100%; height: 150px; margin-bottom: 8px; }
+        .checkbox-row { display: flex; align-items: center; gap: 10px; margin: 12px 0; }
+        .checkbox-row input[type="checkbox"] { width: auto; }
+        .alert { padding: 12px; border-radius: 10px; font-size: 0.85rem; font-weight: 700; margin-bottom: 12px; }
+        .alert-info { background: #e8f4fd; color: #2471a3; }
+        .alert-success { background: #d4efdf; color: #1a6b3c; }
+        .dilekce-metni { background: #fef9e7; border-radius: 12px; padding: 16px; margin-bottom: 16px; font-size: 0.9rem; line-height: 1.7; border: 1px solid #f9e79f; }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+    <header>
+        <div style="font-size:2rem;">🕌</div>
+        <h1>Camide Şenlik Var</h1>
+        <p>Nene Hatun Kız MTAL – Veli İzin Formu</p>
+    </header>
+    <div class="container">
+        <div id="formCard" class="card">
+            <h2>📝 Veli İzin Dilekçesi</h2>
+
+            <div class="dilekce-metni">
+                <p><strong>T.C.<br>BURSA VALİLİĞİ<br>İNEGÖL / NENE HATUN KIZ MESLEKİ VE TEKNİK ANADOLU LİSESİ MÜDÜRLÜĞÜ</strong></p>
+                <p><strong>Konu:</strong> Öğrenci Etkinlik İzin Formu</p>
+                <p style="text-align:center; font-weight:800;">VELİ İZİN DİLEKÇESİ</p>
+                <p>Diyanet İşleri Başkanlığı ev sahipliğinde ve gönüllülük esasına dayalı olarak gerçekleştirilen <strong>“Camide Şenlik Var”</strong> etkinliği kapsamında düzenlenen cami şenliğine, aşağıda bilgilerini verdiğim öğrencimin katılmasına <strong>izin veriyorum.</strong></p>
+                <p><strong>Etkinlik Tarihi:</strong> 06.05.2026</p>
+                <p>Öğrencimin etkinlik süresince okul kurallarına ve etkinlik kurallarına uyacağını, herhangi bir kaza veya olumsuz durumda okulun gerekli tedbirleri alacağını kabul ediyor; gerektiğinde aşağıdaki iletişim numarasından ulaşılabileceğimi bildiririm.</p>
+            </div>
+
+            <label>Öğrencinin Adı Soyadı *</label>
+            <input type="text" id="ogrenciAdi" placeholder="Adı Soyadı">
+
+            <label>Sınıfı *</label>
+            <select id="sinif">
+                <option value="">Seçiniz</option>
+                <option value="9A">9/A</option><option value="9B">9/B</option><option value="9C">9/C</option>
+                <option value="9D">9/D</option><option value="9E">9/E</option><option value="9F">9/F</option>
+                <option value="9G">9/G</option><option value="10A">10/A</option><option value="10B">10/B</option>
+                <option value="10C">10/C</option><option value="10D">10/D</option><option value="10E">10/E</option>
+                <option value="10F">10/F</option><option value="11A">11/A</option><option value="11B">11/B</option>
+                <option value="11CDE">11/CDE</option>
+            </select>
+
+            <label>Veli Adı Soyadı *</label>
+            <input type="text" id="veliAdi" placeholder="Adınız Soyadınız">
+
+            <label>Yakınlık Derecesi *</label>
+            <select id="yakinlik">
+                <option value="">Seçiniz</option>
+                <option value="Anne">Anne</option>
+                <option value="Baba">Baba</option>
+                <option value="Vasi">Vasi</option>
+            </select>
+
+            <label>Telefon No *</label>
+            <input type="tel" id="telefon" placeholder="05XX XXX XX XX">
+
+            <label>E‑posta Adresi (Google hesabınızla aynı olmalı)</label>
+            <input type="email" id="email" placeholder="ornek@posta.com">
+
+            <label>İmzanız (parmağınızla veya fareyle çiziniz) *</label>
+            <canvas id="signatureCanvas" class="signature-box" width="600" height="150"></canvas>
+            <button class="btn btn-outline" onclick="temizleImza()" style="width:auto; padding:8px 16px; margin-bottom:12px;">🗑️ İmzayı Temizle</button>
+
+            <div class="checkbox-row">
+                <input type="checkbox" id="onay">
+                <label for="onay"><strong>Yukarıdaki dilekçe metnini okudum, onaylıyorum.</strong></label>
+            </div>
+            <button class="btn btn-green" onclick="formuGonder()">✅ Formu Gönder</button>
+        </div>
+
+        <div id="successCard" class="card hidden">
+            <h2>🎉 Başvurunuz Alındı</h2>
+            <div class="alert alert-success">Sayın veli, izin formunuz başarıyla iletilmiştir. Etkinlikte görüşmek üzere!</div>
+            <button class="btn btn-blue" onclick="yeniForm()">Yeni Bir Form Doldur</button>
+        </div>
+    </div>
+
+    <script>
+        const SHEETS_URL = 'https://script.google.com/macros/s/AKfycbzZuLD_4s60piZ7F6ioDBvdmbUnNzEa7vBcsPJOePGUx3oYH_T-uvTZeUrxl4r6fDyThA/exec';
+
+        const canvas = document.getElementById('signatureCanvas');
+        const ctx = canvas.getContext('2d');
+        let drawing = false;
+
+        canvas.addEventListener('mousedown', (e) => { drawing = true; ctx.beginPath(); ctx.moveTo(e.offsetX, e.offsetY); });
+        canvas.addEventListener('mousemove', (e) => { if (!drawing) return; ctx.lineTo(e.offsetX, e.offsetY); ctx.stroke(); });
+        canvas.addEventListener('mouseup', () => drawing = false);
+        canvas.addEventListener('mouseleave', () => drawing = false);
+        canvas.addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            drawing = true;
+            const rect = canvas.getBoundingClientRect();
+            const touch = e.touches[0];
+            ctx.beginPath();
+            ctx.moveTo(touch.clientX - rect.left, touch.clientY - rect.top);
+        });
+        canvas.addEventListener('touchmove', (e) => {
+            e.preventDefault();
+            if (!drawing) return;
+            const rect = canvas.getBoundingClientRect();
+            const touch = e.touches[0];
+            ctx.lineTo(touch.clientX - rect.left, touch.clientY - rect.top);
+            ctx.stroke();
+        });
+        canvas.addEventListener('touchend', () => drawing = false);
+
+        function temizleImza() { ctx.clearRect(0, 0, canvas.width, canvas.height); }
+
+        async function formuGonder() {
+            const ogrenciAdi = document.getElementById('ogrenciAdi').value.trim();
+            const sinif = document.getElementById('sinif').value;
+            const veliAdi = document.getElementById('veliAdi').value.trim();
+            const yakinlik = document.getElementById('yakinlik').value;
+            const telefon = document.getElementById('telefon').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const onay = document.getElementById('onay').checked;
+
+            if (!ogrenciAdi || !sinif || !veliAdi || !yakinlik || !telefon || !email) {
+                alert('Lütfen tüm alanları doldurun (e‑posta dâhil).');
+                return;
+            }
+            if (!onay) { alert('Lütfen dilekçe metnini onaylayın.'); return; }
+
+            const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+            let imzaBos = true;
+            for (let i = 3; i < imageData.length; i += 4) {
+                if (imageData[i] > 0) { imzaBos = false; break; }
+            }
+            if (imzaBos) { alert('Lütfen imzanızı atın.'); return; }
+
+            const imzaBase64 = canvas.toDataURL('image/png');
+
+            try {
+                await fetch(SHEETS_URL, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ ogrenciAdi, sinif, veliAdi, yakinlik, telefon, email, imza: imzaBase64 })
+                });
+            } catch(e) {
+                console.log('Hata:', e);
+            }
+
+            document.getElementById('formCard').classList.add('hidden');
+            document.getElementById('successCard').classList.remove('hidden');
+        }
+
+        function yeniForm() {
+            document.getElementById('formCard').classList.remove('hidden');
+            document.getElementById('successCard').classList.add('hidden');
+            document.getElementById('ogrenciAdi').value = '';
+            document.getElementById('sinif').value = '';
+            document.getElementById('veliAdi').value = '';
+            document.getElementById('yakinlik').value = '';
+            document.getElementById('telefon').value = '';
+            document.getElementById('email').value = '';
+            document.getElementById('onay').checked = false;
+            temizleImza();
+        }
+    </script>
+</body>
+</html>
